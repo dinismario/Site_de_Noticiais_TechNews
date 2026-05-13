@@ -17,8 +17,9 @@ export default async function HomePage() {
 
 //import { getTopHeadlines } from "../../website/app/src/interfaces/news";
 import { getTopHeadlines } from "../app/src/interfaces/news";
+import { NewsCards } from "./src/components/NewsCard";
 //import NewsCards from "@/components/NewsCards";
-import NewsCards from "../app/src/components/NewsCard";
+
 
 export default async function HomePage() {
   const data = await getTopHeadlines();

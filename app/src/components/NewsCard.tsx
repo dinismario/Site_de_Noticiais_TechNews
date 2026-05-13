@@ -4,7 +4,7 @@
 /*import { formatDate } from "@/src/utils/formatDate";*/
 //import { formatDate } from "../utils/formatDate";
 //import type { Article } from "@/lib/news";
-import type { Article } from "../interfaces/news";
+/*import type { Article } from "../interfaces/news";
 
 export default function NewsCards({ articles }: { articles: Article[] }) {
   if (!articles.length) {
@@ -57,9 +57,48 @@ export default function NewsCards({ articles }: { articles: Article[] }) {
     </div>
   );
 }
+*/
 
+//import type { Article } from "@/lib/news";
+import type { Article } from "../interfaces/news";
 
+export function NewsCards({ articles }: { articles: Article[] }) {
+  if (!articles.length) {
+    return (
+      <p className="text-center text-gray-400 py-16">
+        Nenhuma notícia disponível.
+      </p>
+    );
+  }
 
+  return (
+    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {articles.map((a) => (
+        <a
+          key={a.url}
+          href={a.url}
+          target="_blank"
+          rel="noreferrer noopener"
+          className="group rounded-xl overflow-hidden bg-[#111a2e] border border-white/10 hover:border-cyan-400 transition-colors flex flex-col"
+        >
+          {a.urlToImage ? (
+            <img src={a.urlToImage} alt={a.title} loading="lazy" className="w-full h-48 object-cover" />
+          ) : (
+            <div className="w-full h-48 bg-white/5" />
+          )}
+          <div className="p-4 flex-1 flex flex-col gap-2">
+            <span className="text-xs uppercase text-cyan-400">{a.source.name}</span>
+            <h3 className="font-semibold group-hover:text-cyan-400 line-clamp-2">{a.title}</h3>
+            {a.description && <p className="text-sm text-gray-400 line-clamp-3">{a.description}</p>}
+            <time className="mt-auto text-xs text-gray-500">
+              {new Date(a.publishedAt).toLocaleDateString("pt-PT")}
+            </time>
+          </div>
+        </a>
+      ))}
+    </div>
+  );
+}
 
 
 

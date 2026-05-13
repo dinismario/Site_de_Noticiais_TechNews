@@ -17,9 +17,9 @@ export default function Footer() {
         <div>
           <h4 className="mb-3 font-semibold text-white">Redes Sociais</h4>
           <ul className="space-y-1 text-sm">
-            <li><a href="#" className="hover:text-cyan-400">Twitter</a></li>
-            <li><a href="#" className="hover:text-cyan-400">LinkedIn</a></li>
-            <li><a href="#" className="hover:text-cyan-400">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/dinis-mario/?skipRedirect=true" className="hover:text-cyan-400">Twitter</a></li>
+            <li><a href="https://www.linkedin.com/in/dinis-mario/?skipRedirect=true" className="hover:text-cyan-400">LinkedIn</a></li>
+            <li><a href="https://github.com/dinismario" className="hover:text-cyan-400">GitHub</a></li>
           </ul>
         </div>
       </div>

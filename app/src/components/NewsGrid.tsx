@@ -16,3 +16,4 @@ export default function NewsGrid({ articles }: { articles: NewsArticle[] }) {
     </div>
   );
 }
+  
