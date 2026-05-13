@@ -39,7 +39,7 @@ export default function Navbar() {
           {currentUser ? (
             <>
               <li className="text-cyan-400">Bem-vindo, {currentUser.name}</li>
-              <li><button onClick={logout} className="rounded bg-red-600 px-4 py-3 hover:bg-red-700">Sair</button></li>
+              <li><button onClick={logout} className="rounded bg-red-600 px-8 py-2 hover:bg-red-700">Sair</button></li>
             </>
           ) : (
             <>

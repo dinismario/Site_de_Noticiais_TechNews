@@ -64,6 +64,37 @@ const posts: Post[] = [
     date: "03 Mai 2026",
     author: "Pedro Santos",
   },
+   {
+    id: 4,
+    title: "Tailwind CSS v4",
+    excerpt: "Tudo o que mudou na nova versão e por que importa para o teu workflow.",
+    image: "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&q=80",
+    category: "CSS",
+    readTime: "9 min",
+    date: "05 Mar 2026",
+    author: "Dinis Mário",
+  },
+
+   {
+    id: 5,
+    title: "Introdução ao Phyton",
+    excerpt: "Por que TS dominou o front-end moderno e como começar hoje no teu projeto.",
+    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80",
+    category: "Phyton",
+    readTime: "5 min",
+    date: "04 Set 2024",
+    author: "Gustavo Guanabara",
+  },
+  {
+    id: 6,
+    title: "HTML5, CSS3 e TAILWIND v4",
+    excerpt: "Tudo o que mudou na nova versão e por que importa para o teu workflow.",
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80",
+    category: "Html, Css e Tailwind",
+    readTime: "6 min",
+    date: "30 Fev 2024",
+    author: "Gustavo Guanabara",
+  },
 ];
 
 export default function BlogPage() {
@@ -84,7 +115,7 @@ export default function BlogPage() {
           {posts.map((p) => (
             <Link
               key={p.id}
-              href={`/blog/${p.id}`}
+              href={`/blog4/${p.id}`}
               className="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur transition-all duration-300 hover:-translate-y-1 hover:border-blue-500/50 hover:shadow-2xl hover:shadow-blue-500/10"
             >
               <div className="relative h-48 overflow-hidden">
